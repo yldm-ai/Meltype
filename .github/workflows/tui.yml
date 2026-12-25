@@ -5,38 +5,6 @@
 name: tui
 
 on:
-  # Core・辞書だけの変更は core.yml のテストと lint.yml の NativeAOT のアナライザーで見るので、ここでは流さない
-  pull_request:
-    paths:
-      - 'tui/**'
-      - 'native/mozc/**'
-      - 'native/zenzai/**'
-      - 'native/build-core-linux.sh'
-      - '.github/actions/linux-native/**'
-      - '.github/actions/linux-mozc/**'
-      - 'src/Meltype.Core.CApi/**'
-      - '.github/workflows/tui.yml'
-  push:
-    branches: [main]
-    paths:
-      - 'tui/**'
-      - 'native/mozc/**'
-      - 'native/zenzai/**'
-      - 'native/build-core-linux.sh'
-      - '.github/actions/linux-native/**'
-      - '.github/actions/linux-mozc/**'
-      - 'src/Meltype.Core/**'
-      - 'src/Meltype.Core.CApi/**'
-      - 'dictionaries/**'
-      - 'nuget.config'
-      - 'global.json'
-      - 'Directory.Build.props'
-      - 'Directory.Build.targets'
-      - 'Directory.Packages.props'
-      - 'src/Directory.Build.props'
-      - 'src/Directory.Build.targets'
-      - 'src/Directory.Packages.props'
-      - '.github/workflows/tui.yml'
   workflow_dispatch:
   workflow_call:
 

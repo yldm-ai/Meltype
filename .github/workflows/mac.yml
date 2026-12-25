@@ -5,26 +5,6 @@
 name: mac
 
 on:
-  # Core・辞書だけの変更は core.yml のテストと lint.yml の NativeAOT のアナライザーで見るので、ここでは流さない
-  pull_request:
-    paths:
-      - 'mac/**'
-      - 'src/Meltype.Core.CApi/**'
-      - 'src/Meltype.Settings/**'
-      - 'native/mozc/**'
-      - 'native/zenzai/**'
-      - '.github/workflows/mac.yml'
-  push:
-    branches: [main]
-    paths:
-      - 'mac/**'
-      - 'src/Meltype.Core/**'
-      - 'src/Meltype.Core.CApi/**'
-      - 'src/Meltype.Settings/**'
-      - 'dictionaries/**'
-      - 'native/mozc/**'
-      - 'native/zenzai/**'
-      - '.github/workflows/mac.yml'
   workflow_dispatch:
   workflow_call:
     secrets:

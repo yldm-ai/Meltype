@@ -6,10 +6,6 @@
 name: windows
 
 on:
-  # paths で絞ると、当たらない Pull Request で必須チェックの test が報告されずマージできなくなる
-  pull_request:
-  push:
-    branches: [main]
   workflow_dispatch:
   workflow_call:
     secrets:

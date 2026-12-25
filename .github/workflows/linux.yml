@@ -7,46 +7,6 @@
 name: linux
 
 on:
-  # Core・辞書だけの変更は core.yml のテストと lint.yml の NativeAOT のアナライザーで見るので、ここでは流さない
-  pull_request:
-    paths:
-      - 'linux/**'
-      - 'native/mozc/**'
-      - 'native/zenzai/**'
-      - 'native/build-core-linux.sh'
-      - '.github/actions/linux-native/**'
-      - '.github/actions/linux-mozc/**'
-      - 'src/Meltype.Core.CApi/**'
-      - 'src/Meltype.Settings/**'
-      - 'package.json'
-      - 'pnpm-lock.yaml'
-      - 'pnpm-workspace.yaml'
-      - '.github/workflows/linux.yml'
-  push:
-    branches: [main]
-    paths:
-      - 'linux/**'
-      - 'native/mozc/**'
-      - 'native/zenzai/**'
-      - 'native/build-core-linux.sh'
-      - '.github/actions/linux-native/**'
-      - '.github/actions/linux-mozc/**'
-      - 'src/Meltype.Core/**'
-      - 'src/Meltype.Core.CApi/**'
-      - 'src/Meltype.Settings/**'
-      - 'package.json'
-      - 'pnpm-lock.yaml'
-      - 'pnpm-workspace.yaml'
-      - 'dictionaries/**'
-      - 'nuget.config'
-      - 'global.json'
-      - 'Directory.Build.props'
-      - 'Directory.Build.targets'
-      - 'Directory.Packages.props'
-      - 'src/Directory.Build.props'
-      - 'src/Directory.Build.targets'
-      - 'src/Directory.Packages.props'
-      - '.github/workflows/linux.yml'
   workflow_dispatch:
   workflow_call:
 

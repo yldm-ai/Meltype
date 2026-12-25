@@ -4,12 +4,6 @@ name: signpath-test
 
 on:
   workflow_dispatch:
-  # PR では秘密を使わず、検証処理と実際のビルドだけを確かめる。
-  pull_request:
-    paths:
-      - '.github/workflows/signpath-test.yml'
-      - 'packaging/*SignPath*'
-      - 'packaging/signpath/**'
 
 permissions:
   contents: read
