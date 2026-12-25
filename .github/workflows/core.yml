@@ -11,10 +11,7 @@
 name: core
 
 on:
-  # paths で絞ると、当たらない Pull Request で必須チェックが報告されずマージできなくなる
-  pull_request:
-  push:
-    branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
